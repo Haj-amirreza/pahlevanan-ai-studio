@@ -41,7 +41,7 @@
 
 ## یوتیوب، Persian Wonderland
 
-هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 33 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
+هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 42 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
 
 [فصل 1](https://www.youtube.com/playlist?list=PLjlJJFBnXZwFtAch93ODLAJsTchAkcBox) · [فصل 2](https://www.youtube.com/playlist?list=PLjlJJFBnXZwHW2syr1y6Bcl0l2M0ttO6z) · [فصل 3](https://www.youtube.com/playlist?list=PLjlJJFBnXZwE9dF9GbclJz9RFiAFTFmtv) · [فصل 4](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEWvidb062rqhB7lQCO9p8C) · [فصل 5](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEayul3J7OK1N60_609rsRb) · [فصل 6](https://www.youtube.com/playlist?list=PLjlJJFBnXZwGaIDneNNk9V3vBzoieIako)
 
@@ -109,22 +109,22 @@
 |Y60|[داستان دو شهر](https://www.youtube.com/watch?v=tIIeTf27INc)|S05E08|2022-03-28|؟|ن|
 |Y61|[قلمدان آهنی](https://www.youtube.com/watch?v=xMGFYCa-MOw)|S05E09|2022-03-29|؟|ن|
 |Y62|[فرمانده طهماسب](https://www.youtube.com/watch?v=H_Aj3WgblQo)|S05E10|؟|؟|م|
-|Y63|[نومرید](https://www.youtube.com/watch?v=roSIFmLlnys)|S05E11|؟|؟|م|
+|Y63|[نومرید](https://www.youtube.com/watch?v=roSIFmLlnys)|S05E11|2022-03-31|؟، 28:07|ن|
 |Y64|[ملک‌التجّار](https://www.youtube.com/watch?v=VPNQdE94nus)|S05E12|2023-03-21|؟|ن|
 |Y65|[حاکم قلابی](https://www.youtube.com/watch?v=_wyr5WMLZd0)|S05E13|2023-03-28|؟|ن|
 |Y66|[داروغۀ جدید](https://www.youtube.com/watch?v=kywHsH74CkI)|S06E01|2023-03-22|؟|ن|
-|Y67|[صندوق امانات](https://www.youtube.com/watch?v=nfR09o37-x4)|S06E02|2023-03-28|؟|م|
-|Y68|[نور پسر میرصلاح](https://www.youtube.com/watch?v=_1SiuSzVrYQ)|S06E03|2023-03-23|؟|م|
-|Y69|[دکمه‌های جادویی](https://www.youtube.com/watch?v=rsJhr9OgQ3U)|S06E04|؟|؟|م|
-|Y70|[طلاساز](https://www.youtube.com/watch?v=B0v0b8iIBus)|S06E05|2023-03-29|؟|م|
-|Y71|[معیّر](https://www.youtube.com/watch?v=SB1JqwkiPIY)|S06E06|2025-04-01|؟|ن|
+|Y67|[صندوق امانات](https://www.youtube.com/watch?v=nfR09o37-x4)|S06E02|2023-03-28|؟، 27:57|ن|
+|Y68|[نور پسر میرصلاح](https://www.youtube.com/watch?v=_1SiuSzVrYQ)|S06E03|2023-03-23|؟، 28:35|ن|
+|Y69|[دکمه‌های جادویی](https://www.youtube.com/watch?v=rsJhr9OgQ3U)|S06E04|2023-03-31|؟، 29:09|ن|
+|Y70|[طلاساز](https://www.youtube.com/watch?v=B0v0b8iIBus)|S06E05|2023-03-29|؟، 28:45|ن|
+|Y71|[معیّر](https://www.youtube.com/watch?v=SB1JqwkiPIY)|S06E06|2025-04-02|؟، 29:00|ن|
 |Y72|[وقف زورخانه](https://www.youtube.com/watch?v=RoPGNIA8cpg)|S06E07|2025-03-27|؟|ن|
-|Y73|[سر نترس](https://www.youtube.com/watch?v=PfPjJksMKYU)|S06E08|2025-03-27|؟|م|
-|Y74|[سیف‌الدّین](https://www.youtube.com/watch?v=sEtgt91Yzb8)|S06E09|2025-03-28|؟|ن|
-|Y75|[شاه دزد](https://www.youtube.com/watch?v=Xc6Rq1bJeaI)|S06E10|2025-04-05|؟|م|
-|Y76|[رودخانۀ خروشان](https://www.youtube.com/watch?v=b-pgw7PPBVw)|S06E11|2025-03-29|؟|م|
-|Y77|[خشم و پشیمانی](https://www.youtube.com/watch?v=YHDNuuK-Pnc)|S06E12|2025-03-30|؟|م|
-|Y78|[قهرمان شهر](https://www.youtube.com/watch?v=ZsNCCaSFRt8)|S06E13|2025-04-04|؟|ن|
+|Y73|[سر نترس](https://www.youtube.com/watch?v=PfPjJksMKYU)|S06E08|2025-03-27|؟، 28:00|ن|
+|Y74|[سیف‌الدّین](https://www.youtube.com/watch?v=sEtgt91Yzb8)|S06E09|2025-03-28|؟، 28:05|ن|
+|Y75|[شاه دزد](https://www.youtube.com/watch?v=Xc6Rq1bJeaI)|S06E10|2025-04-05|؟، 27:22|ن|
+|Y76|[رودخانۀ خروشان](https://www.youtube.com/watch?v=b-pgw7PPBVw)|S06E11|2025-03-29|؟، 28:05|ن|
+|Y77|[خشم و پشیمانی](https://www.youtube.com/watch?v=YHDNuuK-Pnc)|S06E12|2025-03-30|؟، 28:25|ن|
+|Y78|[قهرمان شهر](https://www.youtube.com/watch?v=ZsNCCaSFRt8)|S06E13|2025-04-04|؟، 28:50|ن|
 
 ## وضعیت دسترسی و پیگیری
 
@@ -148,3 +148,17 @@ D1 برای شروع داستان کافی بود. پایان قسمت از آن
 ### شاهد داستانی Y72
 
 رونوشت ترجمه‌شدهٔ یوتیوب در ۱۳:۴۶ تا ۱۴:۰۵، ۱۸:۵۶ و ۲۵:۳۳ تا ۲۶:۳۷ موضوع صندوق، اتهام سرقت و سند وقف را نشان می‌دهد. اطمینان متوسط است. ترجمه در نام اشخاص و مکان‌ها خطا دارد. انتساب زورخانه با خود عنوان تطبیق داده شد. زمان ویدئو ۲۹:۰۰ است. در بررسی Y15، Y34 و Y65 گزینهٔ رونوشت در شرح بازشده دیده نشد.
+
+## ۱۲ • رونوشت‌های ۱۴۰۴
+
+رونوشت قابل مشاهده در یوتیوب با ترجمهٔ انگلیسی، بررسی ۲۰۲۶/۱۲/۳۱. اطمینان متوسط برای رخدادها و پایین‌تر برای املای نام‌ها. حقوق طبق ردیف Y متناظر. زمان کنار علامت سؤال در ستون کیفیت، مدت ویدئو است.
+
+|شاهد|قسمت|پرش به صحنه‌ها|
+|---|---|---|
+|D71|معیّر|[03:24](https://www.youtube.com/watch?v=SB1JqwkiPIY&t=204s) · [04:25](https://www.youtube.com/watch?v=SB1JqwkiPIY&t=265s) · [17:42](https://www.youtube.com/watch?v=SB1JqwkiPIY&t=1062s) · [24:20](https://www.youtube.com/watch?v=SB1JqwkiPIY&t=1460s)|
+|D73|سر نترس|[08:40](https://www.youtube.com/watch?v=PfPjJksMKYU&t=520s) · [10:04](https://www.youtube.com/watch?v=PfPjJksMKYU&t=604s) · [20:29](https://www.youtube.com/watch?v=PfPjJksMKYU&t=1229s) · [26:55](https://www.youtube.com/watch?v=PfPjJksMKYU&t=1615s)|
+|D74|سیف‌الدّین|[03:11](https://www.youtube.com/watch?v=sEtgt91Yzb8&t=191s) · [03:25](https://www.youtube.com/watch?v=sEtgt91Yzb8&t=205s) · [19:38](https://www.youtube.com/watch?v=sEtgt91Yzb8&t=1178s) · [19:53](https://www.youtube.com/watch?v=sEtgt91Yzb8&t=1193s)|
+|D75|شاه دزد|[06:21](https://www.youtube.com/watch?v=Xc6Rq1bJeaI&t=381s) · [07:16](https://www.youtube.com/watch?v=Xc6Rq1bJeaI&t=436s) · [13:26](https://www.youtube.com/watch?v=Xc6Rq1bJeaI&t=806s) · [13:33](https://www.youtube.com/watch?v=Xc6Rq1bJeaI&t=813s)|
+|D76|رودخانۀ خروشان|[12:20](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=740s) · [15:02](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=902s) · [17:17](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=1037s) · [23:12](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=1392s)|
+|D77|خشم و پشیمانی|[04:39](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=279s) · [11:06](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=666s) · [22:18](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1338s) · [24:08](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1448s) · [27:35](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1655s)|
+|D78|قهرمان شهر|[07:01](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=421s) · [10:02](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=602s) · [10:24](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=624s) · [13:39](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=819s)|
