@@ -41,7 +41,7 @@
 
 ## یوتیوب، Persian Wonderland
 
-هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 42 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
+هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 47 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
 
 [فصل 1](https://www.youtube.com/playlist?list=PLjlJJFBnXZwFtAch93ODLAJsTchAkcBox) · [فصل 2](https://www.youtube.com/playlist?list=PLjlJJFBnXZwHW2syr1y6Bcl0l2M0ttO6z) · [فصل 3](https://www.youtube.com/playlist?list=PLjlJJFBnXZwE9dF9GbclJz9RFiAFTFmtv) · [فصل 4](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEWvidb062rqhB7lQCO9p8C) · [فصل 5](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEayul3J7OK1N60_609rsRb) · [فصل 6](https://www.youtube.com/playlist?list=PLjlJJFBnXZwGaIDneNNk9V3vBzoieIako)
 
@@ -88,26 +88,26 @@
 |Y39|[بار دنیا](https://www.youtube.com/watch?v=3OTN9hoW9ks)|S03E13|2019-03-18|؟|ن|
 |Y40|[طرّار بصره](https://www.youtube.com/watch?v=Ui8sx0X25UI)|S04E01|2019-03-19|؟|ن|
 |Y41|[شمس پرنده](https://www.youtube.com/watch?v=VUqEAOVC3qI)|S04E02|؟|؟|م|
-|Y42|[خنزیر](https://www.youtube.com/watch?v=muIJzW-CqrM)|S04E03|2019-03-19|؟|ن|
-|Y43|[فرّخ‌لقا](https://www.youtube.com/watch?v=-L7P0ocujmU)|S04E04|2019-03-19|؟|م|
-|Y44|[حَبّ فلونیا](https://www.youtube.com/watch?v=X39Hk5054rQ)|S04E05|؟|؟|م|
-|Y45|[گوهرتراش](https://www.youtube.com/watch?v=fbyqGALlc5k)|S04E06|؟|؟|م|
+|Y42|[خنزیر](https://www.youtube.com/watch?v=muIJzW-CqrM)|S04E03|2019-03-19|؟، 28:07|ن|
+|Y43|[فرّخ‌لقا](https://www.youtube.com/watch?v=-L7P0ocujmU)|S04E04|2019-03-19|؟، 29:20|ن|
+|Y44|[حَبّ فلونیا](https://www.youtube.com/watch?v=X39Hk5054rQ)|S04E05|2019-03-20|؟، 29:05|ن|
+|Y45|[گوهرتراش](https://www.youtube.com/watch?v=fbyqGALlc5k)|S04E06|2019-03-20|؟، 28:16|ن|
 |Y46|[مرتاض](https://www.youtube.com/watch?v=FlF806PKYck)|S04E07|؟|؟|م|
 |Y47|[خلیل آسیابان](https://www.youtube.com/watch?v=o5hS7HUpw40)|S04E08|2019-03-19|؟|ن|
 |Y48|[شکارچی خرس](https://www.youtube.com/watch?v=EMOvL-Alsrc)|S04E09|؟|؟|م|
 |Y49|[بازگشت به بلخ](https://www.youtube.com/watch?v=mLT3vob7pv4)|S04E10|؟|؟|م|
 |Y50|[دلقک](https://www.youtube.com/watch?v=jVPA2lePo3g)|S04E11|2019-03-20|؟|م|
 |Y51|[قوش](https://www.youtube.com/watch?v=KaZeRJFI0AQ)|S04E12|؟|؟|م|
-|Y52|[توبۀ تیمور](https://www.youtube.com/watch?v=VyQm3SlDCzA)|S04E13|؟|؟|م|
-|Y53|[گلرخ](https://www.youtube.com/watch?v=xvhuEFj3gMI)|S05E01|2022-03-26|؟|ن|
+|Y52|[توبۀ تیمور](https://www.youtube.com/watch?v=VyQm3SlDCzA)|S04E13|2019-04-09|؟، 32:59|ن|
+|Y53|[گلرخ](https://www.youtube.com/watch?v=xvhuEFj3gMI)|S05E01|2022-03-26|؟، 28:36|ن|
 |Y54|[اژدر](https://www.youtube.com/watch?v=sqJuX00pTR8)|S05E02|؟|؟|م|
-|Y55|[فیروز و پیروز](https://www.youtube.com/watch?v=1ExqpkeR2T4)|S05E03|2022-03-26|؟|ن|
+|Y55|[فیروز و پیروز](https://www.youtube.com/watch?v=1ExqpkeR2T4)|S05E03|2022-03-26|؟، 28:14|ن|
 |Y56|[بز کوهی](https://www.youtube.com/watch?v=4tzpSUJ9wpo)|S05E04|2022-03-24|؟|ن|
-|Y57|[فیل‌بردوش](https://www.youtube.com/watch?v=IqpNIdJ2ENA)|S05E05|2022-03-25|؟|ن|
-|Y58|[پهلوان حشمت](https://www.youtube.com/watch?v=Flaclf4huIg)|S05E06|؟|؟|م|
-|Y59|[مدیحه‌گو](https://www.youtube.com/watch?v=VaX6teF49nk)|S05E07|2022-03-27|؟|ن|
-|Y60|[داستان دو شهر](https://www.youtube.com/watch?v=tIIeTf27INc)|S05E08|2022-03-28|؟|ن|
-|Y61|[قلمدان آهنی](https://www.youtube.com/watch?v=xMGFYCa-MOw)|S05E09|2022-03-29|؟|ن|
+|Y57|[فیل‌بردوش](https://www.youtube.com/watch?v=IqpNIdJ2ENA)|S05E05|2022-03-25|؟، 29:18|ن|
+|Y58|[پهلوان حشمت](https://www.youtube.com/watch?v=Flaclf4huIg)|S05E06|2022-03-26|؟، 28:41|ن|
+|Y59|[مدیحه‌گو](https://www.youtube.com/watch?v=VaX6teF49nk)|S05E07|2022-03-27|؟، 28:52|ن|
+|Y60|[داستان دو شهر](https://www.youtube.com/watch?v=tIIeTf27INc)|S05E08|2022-03-28|؟، 28:30|ن|
+|Y61|[قلمدان آهنی](https://www.youtube.com/watch?v=xMGFYCa-MOw)|S05E09|2022-03-29|؟، 28:55|ن|
 |Y62|[فرمانده طهماسب](https://www.youtube.com/watch?v=H_Aj3WgblQo)|S05E10|؟|؟|م|
 |Y63|[نومرید](https://www.youtube.com/watch?v=roSIFmLlnys)|S05E11|2022-03-31|؟، 28:07|ن|
 |Y64|[ملک‌التجّار](https://www.youtube.com/watch?v=VPNQdE94nus)|S05E12|2023-03-21|؟|ن|
@@ -162,3 +162,12 @@ D1 برای شروع داستان کافی بود. پایان قسمت از آن
 |D76|رودخانۀ خروشان|[12:20](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=740s) · [15:02](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=902s) · [17:17](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=1037s) · [23:12](https://www.youtube.com/watch?v=b-pgw7PPBVw&t=1392s)|
 |D77|خشم و پشیمانی|[04:39](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=279s) · [11:06](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=666s) · [22:18](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1338s) · [24:08](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1448s) · [27:35](https://www.youtube.com/watch?v=YHDNuuK-Pnc&t=1655s)|
 |D78|قهرمان شهر|[07:01](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=421s) · [10:02](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=602s) · [10:24](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=624s) · [13:39](https://www.youtube.com/watch?v=ZsNCCaSFRt8&t=819s)|
+
+## ۱۳ • رونوشت فارسی فصل‌های چهار و پنج
+
+رونوشت قابل مشاهده در یوتیوب با ترجمهٔ انگلیسی، بررسی ۲۰۲۶/۱۲/۳۱. اطمینان متوسط برای رخدادها و پایین‌تر برای املای نام‌ها. حقوق طبق ردیف Y متناظر. زمان کنار علامت سؤال در ستون کیفیت، مدت ویدئو است.
+
+|شاهد|قسمت|پرش به صحنه‌ها|
+|---|---|---|
+|D52|توبۀ تیمور|[06:59](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=419s) · [16:37](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=997s) · [23:47](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1427s) · [25:55](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1555s) · [29:17](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1757s)|
+|D60|داستان دو شهر|[01:08](https://www.youtube.com/watch?v=tIIeTf27INc&t=68s) · [02:41](https://www.youtube.com/watch?v=tIIeTf27INc&t=161s) · [09:11](https://www.youtube.com/watch?v=tIIeTf27INc&t=551s) · [09:27](https://www.youtube.com/watch?v=tIIeTf27INc&t=567s) · [27:34](https://www.youtube.com/watch?v=tIIeTf27INc&t=1654s)|
