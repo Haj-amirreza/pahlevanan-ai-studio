@@ -41,7 +41,9 @@
 
 ## یوتیوب، Persian Wonderland
 
-هر ردیف یک صفحهٔ ویدئو است. تاریخ بارگذاری از نمایهٔ یوتیوب گرفته شده است. پس از حذف شناسه‌های تکراری و کلیپ‌های نامرتبط، ۴۲ تطبیق عنوان باقی ماند. در ۲۹ مورد عبارت مجوز انتشار در توضیحات بازیابی شد. نبودن عبارت در نمایه، فقدان مجوز را اثبات نمی‌کند.
+هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 33 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
+
+[فصل 1](https://www.youtube.com/playlist?list=PLjlJJFBnXZwFtAch93ODLAJsTchAkcBox) · [فصل 2](https://www.youtube.com/playlist?list=PLjlJJFBnXZwHW2syr1y6Bcl0l2M0ttO6z) · [فصل 3](https://www.youtube.com/playlist?list=PLjlJJFBnXZwE9dF9GbclJz9RFiAFTFmtv) · [فصل 4](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEWvidb062rqhB7lQCO9p8C) · [فصل 5](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEayul3J7OK1N60_609rsRb) · [فصل 6](https://www.youtube.com/playlist?list=PLjlJJFBnXZwGaIDneNNk9V3vBzoieIako)
 
 |کد|ویدئو|شناسه|بارگذاری|کیفیت|حق|
 |---|---|---|---|---|---|
@@ -49,38 +51,74 @@
 |Y02|[صفی](https://www.youtube.com/watch?v=mPvWOobwp_g)|S01E02|2019-04-10|؟|ن|
 |Y03|[ببر زنده](https://www.youtube.com/watch?v=zyLl-9wYyXw)|S01E03|2019-03-11|؟|ن|
 |Y04|[معرکه‌گیر](https://www.youtube.com/watch?v=xvjChPxUJ68)|S01E04|2019-03-11|؟|ن|
+|Y05|[سنگ آسیاب](https://www.youtube.com/watch?v=b_eQabdbCHk)|S01E05|؟|؟|م|
 |Y06|[پیکی از خیوه](https://www.youtube.com/watch?v=F2l_7QNFu98)|S01E06|2019-03-12|؟|ن|
+|Y07|[مالیات عقب‌افتاده](https://www.youtube.com/watch?v=JAkm9pkAloc)|S01E07|؟|؟|م|
 |Y08|[گرگ‌ها](https://www.youtube.com/watch?v=8bxAPjyub2c)|S01E08|2019-03-12|؟|ن|
 |Y09|[شمشیر پوریا](https://www.youtube.com/watch?v=IRPTWCP7tvs)|S01E09|2019-03-12|؟|م|
+|Y10|[گنج](https://www.youtube.com/watch?v=JoLjf_rpLX8)|S01E10|؟|؟|م|
 |Y11|[مسابقۀ اسب‌دوانی](https://www.youtube.com/watch?v=LmLGk9Na4Ps)|S01E11|2019-03-12|؟|ن|
 |Y12|[دختر حاکم](https://www.youtube.com/watch?v=LEilFqHj6vY)|S01E12|2019-03-12|؟|ن|
+|Y13|[دزد اسب‌ها](https://www.youtube.com/watch?v=gxajJsbH9zI)|S01E13|؟|؟|م|
+|Y14|[طوطی سخن‌گو](https://www.youtube.com/watch?v=_LRr3B3D5VQ)|S02E01|؟|؟|م|
+|Y15|[گرد سیاه](https://www.youtube.com/watch?v=Fe93KCDeanU)|S02E02|2019-03-13|؟|ن|
+|Y16|[جبّار](https://www.youtube.com/watch?v=R9aBjPteMwU)|S02E03|؟|؟|م|
 |Y17|[قول یک دزد](https://www.youtube.com/watch?v=tPD4kYO1kEo)|S02E04|2019-03-13|؟|م|
+|Y18|[امانت](https://www.youtube.com/watch?v=IiikFQSIYFE)|S02E05|؟|؟|م|
+|Y19|[فیل جنگی](https://www.youtube.com/watch?v=-UdWLaWW8DU)|S02E06|؟|؟|م|
+|Y20|[صفدر](https://www.youtube.com/watch?v=cSqK_HYPqY0)|S02E07|؟|؟|م|
 |Y21|[فتوّت‌نامۀ آهنگری](https://www.youtube.com/watch?v=RNmiJ5Lf1Hw)|S02E08|2019-03-14|؟|ن|
+|Y22|[حکیم دربار](https://www.youtube.com/watch?v=2L0ZvybrBb8)|S02E09|؟|؟|م|
 |Y23|[شرح احوال](https://www.youtube.com/watch?v=bmI_XizKdwA)|S02E10|2019-03-15|؟|ن|
 |Y24|[گنج اسکندر](https://www.youtube.com/watch?v=bAAAS5fiGhA)|S02E11|2019-03-15|؟|ن|
 |Y25|[امیرهوشنگ](https://www.youtube.com/watch?v=TP2wSMjYYeI)|S02E12|2019-03-15|؟|ن|
+|Y26|[کیمیاگر](https://www.youtube.com/watch?v=TuMBBYDt_FM)|S02E13|؟|؟|م|
 |Y27|[عیّار سیاه‌پوش](https://www.youtube.com/watch?v=cRkjWERHo_M)|S03E01|2019-03-16|؟|ن|
 |Y28|[وصیت خواجه سهیل](https://www.youtube.com/watch?v=K9qZwTMbwhU)|S03E02|2019-03-16|؟|م|
+|Y29|[ستارۀ نجم‌الضرر](https://www.youtube.com/watch?v=6Hx9bPE9iHM)|S03E03|؟|؟|م|
+|Y30|[میراث صحّاف](https://www.youtube.com/watch?v=IClXDQMi6EE)|S03E04|؟|؟|م|
+|Y31|[کهنه‌سوار](https://www.youtube.com/watch?v=bp-sArh7ykE)|S03E05|؟|؟|م|
+|Y32|[بلقیس](https://www.youtube.com/watch?v=DCE9Q3FZJb8)|S03E06|؟|؟|م|
+|Y33|[راما و مارها](https://www.youtube.com/watch?v=cW9K8awkTbg)|S03E07|؟|؟|م|
+|Y34|[شبدیز](https://www.youtube.com/watch?v=clTftageisU)|S03E08|2019-03-17|؟|ن|
+|Y35|[صفّار](https://www.youtube.com/watch?v=tqvPBqLjmH4)|S03E09|؟|؟|م|
+|Y36|[سالار](https://www.youtube.com/watch?v=k4VTjlxvqJM)|S03E10|؟|؟|م|
 |Y37|[فدایی](https://www.youtube.com/watch?v=YlT_AGt6kQc)|S03E11|2019-03-18|؟|م|
+|Y38|[آهنگری یاور](https://www.youtube.com/watch?v=ZQzHHW1mQPE)|S03E12|؟|؟|م|
 |Y39|[بار دنیا](https://www.youtube.com/watch?v=3OTN9hoW9ks)|S03E13|2019-03-18|؟|ن|
 |Y40|[طرّار بصره](https://www.youtube.com/watch?v=Ui8sx0X25UI)|S04E01|2019-03-19|؟|ن|
+|Y41|[شمس پرنده](https://www.youtube.com/watch?v=VUqEAOVC3qI)|S04E02|؟|؟|م|
 |Y42|[خنزیر](https://www.youtube.com/watch?v=muIJzW-CqrM)|S04E03|2019-03-19|؟|ن|
 |Y43|[فرّخ‌لقا](https://www.youtube.com/watch?v=-L7P0ocujmU)|S04E04|2019-03-19|؟|م|
+|Y44|[حَبّ فلونیا](https://www.youtube.com/watch?v=X39Hk5054rQ)|S04E05|؟|؟|م|
+|Y45|[گوهرتراش](https://www.youtube.com/watch?v=fbyqGALlc5k)|S04E06|؟|؟|م|
+|Y46|[مرتاض](https://www.youtube.com/watch?v=FlF806PKYck)|S04E07|؟|؟|م|
 |Y47|[خلیل آسیابان](https://www.youtube.com/watch?v=o5hS7HUpw40)|S04E08|2019-03-19|؟|ن|
+|Y48|[شکارچی خرس](https://www.youtube.com/watch?v=EMOvL-Alsrc)|S04E09|؟|؟|م|
+|Y49|[بازگشت به بلخ](https://www.youtube.com/watch?v=mLT3vob7pv4)|S04E10|؟|؟|م|
 |Y50|[دلقک](https://www.youtube.com/watch?v=jVPA2lePo3g)|S04E11|2019-03-20|؟|م|
+|Y51|[قوش](https://www.youtube.com/watch?v=KaZeRJFI0AQ)|S04E12|؟|؟|م|
+|Y52|[توبۀ تیمور](https://www.youtube.com/watch?v=VyQm3SlDCzA)|S04E13|؟|؟|م|
 |Y53|[گلرخ](https://www.youtube.com/watch?v=xvhuEFj3gMI)|S05E01|2022-03-26|؟|ن|
+|Y54|[اژدر](https://www.youtube.com/watch?v=sqJuX00pTR8)|S05E02|؟|؟|م|
 |Y55|[فیروز و پیروز](https://www.youtube.com/watch?v=1ExqpkeR2T4)|S05E03|2022-03-26|؟|ن|
 |Y56|[بز کوهی](https://www.youtube.com/watch?v=4tzpSUJ9wpo)|S05E04|2022-03-24|؟|ن|
 |Y57|[فیل‌بردوش](https://www.youtube.com/watch?v=IqpNIdJ2ENA)|S05E05|2022-03-25|؟|ن|
+|Y58|[پهلوان حشمت](https://www.youtube.com/watch?v=Flaclf4huIg)|S05E06|؟|؟|م|
 |Y59|[مدیحه‌گو](https://www.youtube.com/watch?v=VaX6teF49nk)|S05E07|2022-03-27|؟|ن|
 |Y60|[داستان دو شهر](https://www.youtube.com/watch?v=tIIeTf27INc)|S05E08|2022-03-28|؟|ن|
 |Y61|[قلمدان آهنی](https://www.youtube.com/watch?v=xMGFYCa-MOw)|S05E09|2022-03-29|؟|ن|
+|Y62|[فرمانده طهماسب](https://www.youtube.com/watch?v=H_Aj3WgblQo)|S05E10|؟|؟|م|
+|Y63|[نومرید](https://www.youtube.com/watch?v=roSIFmLlnys)|S05E11|؟|؟|م|
 |Y64|[ملک‌التجّار](https://www.youtube.com/watch?v=VPNQdE94nus)|S05E12|2023-03-21|؟|ن|
+|Y65|[حاکم قلابی](https://www.youtube.com/watch?v=_wyr5WMLZd0)|S05E13|2023-03-28|؟|ن|
 |Y66|[داروغۀ جدید](https://www.youtube.com/watch?v=kywHsH74CkI)|S06E01|2023-03-22|؟|ن|
 |Y67|[صندوق امانات](https://www.youtube.com/watch?v=nfR09o37-x4)|S06E02|2023-03-28|؟|م|
 |Y68|[نور پسر میرصلاح](https://www.youtube.com/watch?v=_1SiuSzVrYQ)|S06E03|2023-03-23|؟|م|
+|Y69|[دکمه‌های جادویی](https://www.youtube.com/watch?v=rsJhr9OgQ3U)|S06E04|؟|؟|م|
 |Y70|[طلاساز](https://www.youtube.com/watch?v=B0v0b8iIBus)|S06E05|2023-03-29|؟|م|
 |Y71|[معیّر](https://www.youtube.com/watch?v=SB1JqwkiPIY)|S06E06|2025-04-01|؟|ن|
+|Y72|[وقف زورخانه](https://www.youtube.com/watch?v=RoPGNIA8cpg)|S06E07|2025-03-27|؟|ن|
 |Y73|[سر نترس](https://www.youtube.com/watch?v=PfPjJksMKYU)|S06E08|2025-03-27|؟|م|
 |Y74|[سیف‌الدّین](https://www.youtube.com/watch?v=sEtgt91Yzb8)|S06E09|2025-03-28|؟|ن|
 |Y75|[شاه دزد](https://www.youtube.com/watch?v=Xc6Rq1bJeaI)|S06E10|2025-04-05|؟|م|
@@ -106,3 +144,7 @@
 |D4|[شبدیز در TheTVDB](https://www.thetvdb.com/series/the-heroes-ir/episodes/8975578)|تأیید هویت S03E08، بدون خلاصهٔ مستقل|۲۱ آوریل ۲۰۱۷ تاریخ منتسب به پخش، ۳۰ دقیقه طبق رکورد|م|
 
 D1 برای شروع داستان کافی بود. پایان قسمت از آن نتیجه‌گیری نشد. D2 فقط گره آغازین را مشخص می‌کند. برای «شبدیز» همچنان به شاهد مستقل از شرح تکراری IMDb نیاز است.
+
+### شاهد داستانی Y72
+
+رونوشت ترجمه‌شدهٔ یوتیوب در ۱۳:۴۶ تا ۱۴:۰۵، ۱۸:۵۶ و ۲۵:۳۳ تا ۲۶:۳۷ موضوع صندوق، اتهام سرقت و سند وقف را نشان می‌دهد. اطمینان متوسط است. ترجمه در نام اشخاص و مکان‌ها خطا دارد. انتساب زورخانه با خود عنوان تطبیق داده شد. زمان ویدئو ۲۹:۰۰ است. در بررسی Y15، Y34 و Y65 گزینهٔ رونوشت در شرح بازشده دیده نشد.
