@@ -1,5 +1,6 @@
 """Read the Markdown tables locally. No dependencies or network."""
 from pathlib import Path
+from datetime import date
 import argparse
 import re
 
@@ -28,6 +29,12 @@ def main():
     vids = list(rows('SOURCE_AND_LICENSES', r'Y\d+'))
     check(eps and all(len(r)==7 for r in eps), 'episode table error')
     check(all(len(r)==6 for r in vids), 'source table error')
+    for v in vids:
+        try:
+            if date.fromisoformat(v[3]).isoformat() != v[3]:
+                raise ValueError
+        except ValueError:
+            raise SystemExit('missing or invalid YouTube date '+v[0])
     check(len({r[0] for r in eps})==len(eps), 'duplicate episode')
     check(len({r[0] for r in vids})==len(vids), 'duplicate source')
     urls = [r[1].partition('](')[2].rstrip(')') for r in vids]
@@ -61,7 +68,7 @@ def main():
     if args.query=='stats':
         print('episodes',len(eps),'plots',len(eps)-len(gaps),'gaps',len(gaps),
               'video_links',len(vids),'missing_video',len(missing),
-              'T_dates',sum(r[2]!='—' for r in eps),'T_W_conflicts',len(conflicts))
+              'youtube_dates',len(vids),'T_dates',sum(r[2]!='—' for r in eps),'T_W_conflicts',len(conflicts))
         return
     selected = {'gaps':gaps, 'videos':missing, 'conflicts':conflicts}.get(args.query)
     if selected is None:
