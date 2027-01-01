@@ -61,7 +61,7 @@
 |Y12|[دختر حاکم](https://www.youtube.com/watch?v=LEilFqHj6vY)|S01E12|2019-03-12|؟، 32:25|ن|
 |Y13|[دزد اسب‌ها](https://www.youtube.com/watch?v=gxajJsbH9zI)|S01E13|؟|؟|م|
 |Y14|[طوطی سخن‌گو](https://www.youtube.com/watch?v=_LRr3B3D5VQ)|S02E01|؟|؟|م|
-|Y15|[گرد سیاه](https://www.youtube.com/watch?v=Fe93KCDeanU)|S02E02|2019-03-13|؟|ن|
+|Y15|[گرد سیاه](https://www.youtube.com/watch?v=Fe93KCDeanU)|S02E02|2019-03-13|؟، 30:13|ن|
 |Y16|[جبّار](https://www.youtube.com/watch?v=R9aBjPteMwU)|S02E03|؟|؟|م|
 |Y17|[قول یک دزد](https://www.youtube.com/watch?v=tPD4kYO1kEo)|S02E04|2019-03-13|؟|م|
 |Y18|[امانت](https://www.youtube.com/watch?v=IiikFQSIYFE)|S02E05|؟|؟|م|
@@ -80,7 +80,7 @@
 |Y31|[کهنه‌سوار](https://www.youtube.com/watch?v=bp-sArh7ykE)|S03E05|؟|؟|م|
 |Y32|[بلقیس](https://www.youtube.com/watch?v=DCE9Q3FZJb8)|S03E06|؟|؟|م|
 |Y33|[راما و مارها](https://www.youtube.com/watch?v=cW9K8awkTbg)|S03E07|؟|؟|م|
-|Y34|[شبدیز](https://www.youtube.com/watch?v=clTftageisU)|S03E08|2019-03-17|؟|ن|
+|Y34|[شبدیز](https://www.youtube.com/watch?v=clTftageisU)|S03E08|2019-03-17|؟، 28:46|ن|
 |Y35|[صفّار](https://www.youtube.com/watch?v=tqvPBqLjmH4)|S03E09|؟|؟|م|
 |Y36|[سالار](https://www.youtube.com/watch?v=k4VTjlxvqJM)|S03E10|؟|؟|م|
 |Y37|[فدایی](https://www.youtube.com/watch?v=YlT_AGt6kQc)|S03E11|2019-03-18|؟|م|
@@ -111,14 +111,14 @@
 |Y62|[فرمانده طهماسب](https://www.youtube.com/watch?v=H_Aj3WgblQo)|S05E10|؟|؟|م|
 |Y63|[نومرید](https://www.youtube.com/watch?v=roSIFmLlnys)|S05E11|2022-03-31|؟، 28:07|ن|
 |Y64|[ملک‌التجّار](https://www.youtube.com/watch?v=VPNQdE94nus)|S05E12|2023-03-21|؟|ن|
-|Y65|[حاکم قلابی](https://www.youtube.com/watch?v=_wyr5WMLZd0)|S05E13|2023-03-28|؟|ن|
+|Y65|[حاکم قلابی](https://www.youtube.com/watch?v=_wyr5WMLZd0)|S05E13|2023-03-28|؟، 28:41|ن|
 |Y66|[داروغۀ جدید](https://www.youtube.com/watch?v=kywHsH74CkI)|S06E01|2023-03-22|؟|ن|
 |Y67|[صندوق امانات](https://www.youtube.com/watch?v=nfR09o37-x4)|S06E02|2023-03-28|؟، 27:57|ن|
 |Y68|[نور پسر میرصلاح](https://www.youtube.com/watch?v=_1SiuSzVrYQ)|S06E03|2023-03-23|؟، 28:35|ن|
 |Y69|[دکمه‌های جادویی](https://www.youtube.com/watch?v=rsJhr9OgQ3U)|S06E04|2023-03-31|؟، 29:09|ن|
 |Y70|[طلاساز](https://www.youtube.com/watch?v=B0v0b8iIBus)|S06E05|2023-03-29|؟، 28:45|ن|
 |Y71|[معیّر](https://www.youtube.com/watch?v=SB1JqwkiPIY)|S06E06|2025-04-02|؟، 29:00|ن|
-|Y72|[وقف زورخانه](https://www.youtube.com/watch?v=RoPGNIA8cpg)|S06E07|2025-03-27|؟|ن|
+|Y72|[وقف زورخانه](https://www.youtube.com/watch?v=RoPGNIA8cpg)|S06E07|2025-03-27|؟، 29:00|ن|
 |Y73|[سر نترس](https://www.youtube.com/watch?v=PfPjJksMKYU)|S06E08|2025-03-27|؟، 28:00|ن|
 |Y74|[سیف‌الدّین](https://www.youtube.com/watch?v=sEtgt91Yzb8)|S06E09|2025-03-28|؟، 28:05|ن|
 |Y75|[شاه دزد](https://www.youtube.com/watch?v=Xc6Rq1bJeaI)|S06E10|2025-04-05|؟، 27:22|ن|
@@ -178,3 +178,9 @@ D1 برای شروع داستان کافی بود. پایان قسمت از آن
 |---|---|---|---|
 |D04|معرکه‌گیر، [دعوت به کشتی](https://www.youtube.com/watch?v=xvjChPxUJ68&t=87s)، [نقشهٔ اسکندر](https://www.youtube.com/watch?v=xvjChPxUJ68&t=625s)، [کودکان](https://www.youtube.com/watch?v=xvjChPxUJ68&t=1139s)، [درخواست آزادی](https://www.youtube.com/watch?v=xvjChPxUJ68&t=1813s)|رونوشت فارسی Y04، اطمینان متوسط به بالا، تاریخ در جدول Y|ن|
 |D53|[گلرخ در فیلو](https://dashboard.tablighgram.com/v/rm9Yvc5)|شرح اختصاصی بارگذار، تاریخ دقیق نامعلوم، بررسی ۲۰۲۷/۰۱/۰۱، اطمینان پایین، املای نام تعقیب‌کننده نیازمند شنیدن است|م|
+|D42|[خنزیر، توضیح بارگذار فیلو](https://dashboard.tablighgram.com/v/IUlIvuD)|تاریخ انتشار و وضوح نامعلوم، بررسی ۲۰۲۷/۰۱/۰۱، اطمینان پایین، اسامی خوانا نیستند|م|
+|D58|[پهلوان حشمت، توضیح بارگذار فیلو](https://dashboard.tablighgram.com/v/UFjd8fA)|تاریخ انتشار و وضوح نامعلوم، بررسی ۲۰۲۷/۰۱/۰۱، اطمینان پایین، فقط مقدمهٔ قسمت|م|
+
+### بررسی تعارض شبدیز
+
+[صفحهٔ مستقل شبدیز در IMDb](https://www.imdb.com/title/tt30973212/) همان ماجرای شباهت راهزن به پوریا را که در I3 دیده می‌شود بازگو می‌کند. این دو صفحه یک پایگاه‌اند و دو تأیید مستقل به شمار نمی‌آیند. رونوشت Y34 در دسترس نبود. تا مقایسه با Y35، خلاصهٔ Y34 باز می‌ماند.
