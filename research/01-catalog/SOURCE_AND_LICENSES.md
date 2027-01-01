@@ -41,7 +41,7 @@
 
 ## یوتیوب، Persian Wonderland
 
-هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 47 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
+هویت ویدئوها در ۲۰۲۶/۱۲/۳۱ با متن پیوندهای قابل کلیک کانال کنترل شد. ۷۷ عنوان در شش فهرست به علاوهٔ «صفی» در صفحهٔ مستقل Y02 از دور پیشین. ترتیب نمایشی فصل ۵ و ۶ با ترتیب F فرق دارد. ترتیب براساس عنوان حفظ شد. در 51 مورد ادعای اجازهٔ انتشار خود کانال مشاهده شد. «؟» یعنی تاریخ بارگذاری یا کیفیت بازیابی نشد. ناموجود بودن این داده به معنی خرابی لینک نیست. سلامت پخش سرتاسری کنترل نشده است.
 
 [فصل 1](https://www.youtube.com/playlist?list=PLjlJJFBnXZwFtAch93ODLAJsTchAkcBox) · [فصل 2](https://www.youtube.com/playlist?list=PLjlJJFBnXZwHW2syr1y6Bcl0l2M0ttO6z) · [فصل 3](https://www.youtube.com/playlist?list=PLjlJJFBnXZwE9dF9GbclJz9RFiAFTFmtv) · [فصل 4](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEWvidb062rqhB7lQCO9p8C) · [فصل 5](https://www.youtube.com/playlist?list=PLjlJJFBnXZwEayul3J7OK1N60_609rsRb) · [فصل 6](https://www.youtube.com/playlist?list=PLjlJJFBnXZwGaIDneNNk9V3vBzoieIako)
 
@@ -50,15 +50,15 @@
 |Y01|[کبادۀ پهلوان حیدر](https://www.youtube.com/watch?v=KBxe4ZRjWA4)|S01E01|2019-03-10|؟|ن|
 |Y02|[صفی](https://www.youtube.com/watch?v=mPvWOobwp_g)|S01E02|2019-04-10|؟|ن|
 |Y03|[ببر زنده](https://www.youtube.com/watch?v=zyLl-9wYyXw)|S01E03|2019-03-11|؟|ن|
-|Y04|[معرکه‌گیر](https://www.youtube.com/watch?v=xvjChPxUJ68)|S01E04|2019-03-11|؟|ن|
+|Y04|[معرکه‌گیر](https://www.youtube.com/watch?v=xvjChPxUJ68)|S01E04|2019-03-11|؟، 32:43|ن|
 |Y05|[سنگ آسیاب](https://www.youtube.com/watch?v=b_eQabdbCHk)|S01E05|؟|؟|م|
 |Y06|[پیکی از خیوه](https://www.youtube.com/watch?v=F2l_7QNFu98)|S01E06|2019-03-12|؟|ن|
 |Y07|[مالیات عقب‌افتاده](https://www.youtube.com/watch?v=JAkm9pkAloc)|S01E07|؟|؟|م|
 |Y08|[گرگ‌ها](https://www.youtube.com/watch?v=8bxAPjyub2c)|S01E08|2019-03-12|؟|ن|
 |Y09|[شمشیر پوریا](https://www.youtube.com/watch?v=IRPTWCP7tvs)|S01E09|2019-03-12|؟|م|
 |Y10|[گنج](https://www.youtube.com/watch?v=JoLjf_rpLX8)|S01E10|؟|؟|م|
-|Y11|[مسابقۀ اسب‌دوانی](https://www.youtube.com/watch?v=LmLGk9Na4Ps)|S01E11|2019-03-12|؟|ن|
-|Y12|[دختر حاکم](https://www.youtube.com/watch?v=LEilFqHj6vY)|S01E12|2019-03-12|؟|ن|
+|Y11|[مسابقۀ اسب‌دوانی](https://www.youtube.com/watch?v=LmLGk9Na4Ps)|S01E11|2019-03-12|؟، 36:33|ن|
+|Y12|[دختر حاکم](https://www.youtube.com/watch?v=LEilFqHj6vY)|S01E12|2019-03-12|؟، 32:25|ن|
 |Y13|[دزد اسب‌ها](https://www.youtube.com/watch?v=gxajJsbH9zI)|S01E13|؟|؟|م|
 |Y14|[طوطی سخن‌گو](https://www.youtube.com/watch?v=_LRr3B3D5VQ)|S02E01|؟|؟|م|
 |Y15|[گرد سیاه](https://www.youtube.com/watch?v=Fe93KCDeanU)|S02E02|2019-03-13|؟|ن|
@@ -66,7 +66,7 @@
 |Y17|[قول یک دزد](https://www.youtube.com/watch?v=tPD4kYO1kEo)|S02E04|2019-03-13|؟|م|
 |Y18|[امانت](https://www.youtube.com/watch?v=IiikFQSIYFE)|S02E05|؟|؟|م|
 |Y19|[فیل جنگی](https://www.youtube.com/watch?v=-UdWLaWW8DU)|S02E06|؟|؟|م|
-|Y20|[صفدر](https://www.youtube.com/watch?v=cSqK_HYPqY0)|S02E07|؟|؟|م|
+|Y20|[صفدر](https://www.youtube.com/watch?v=cSqK_HYPqY0)|S02E07|2019-03-14|؟، 29:32|ن|
 |Y21|[فتوّت‌نامۀ آهنگری](https://www.youtube.com/watch?v=RNmiJ5Lf1Hw)|S02E08|2019-03-14|؟|ن|
 |Y22|[حکیم دربار](https://www.youtube.com/watch?v=2L0ZvybrBb8)|S02E09|؟|؟|م|
 |Y23|[شرح احوال](https://www.youtube.com/watch?v=bmI_XizKdwA)|S02E10|2019-03-15|؟|ن|
@@ -92,10 +92,10 @@
 |Y43|[فرّخ‌لقا](https://www.youtube.com/watch?v=-L7P0ocujmU)|S04E04|2019-03-19|؟، 29:20|ن|
 |Y44|[حَبّ فلونیا](https://www.youtube.com/watch?v=X39Hk5054rQ)|S04E05|2019-03-20|؟، 29:05|ن|
 |Y45|[گوهرتراش](https://www.youtube.com/watch?v=fbyqGALlc5k)|S04E06|2019-03-20|؟، 28:16|ن|
-|Y46|[مرتاض](https://www.youtube.com/watch?v=FlF806PKYck)|S04E07|؟|؟|م|
-|Y47|[خلیل آسیابان](https://www.youtube.com/watch?v=o5hS7HUpw40)|S04E08|2019-03-19|؟|ن|
-|Y48|[شکارچی خرس](https://www.youtube.com/watch?v=EMOvL-Alsrc)|S04E09|؟|؟|م|
-|Y49|[بازگشت به بلخ](https://www.youtube.com/watch?v=mLT3vob7pv4)|S04E10|؟|؟|م|
+|Y46|[مرتاض](https://www.youtube.com/watch?v=FlF806PKYck)|S04E07|2019-03-20|؟، 26:48|ن|
+|Y47|[خلیل آسیابان](https://www.youtube.com/watch?v=o5hS7HUpw40)|S04E08|2019-03-20|؟، 28:56|ن|
+|Y48|[شکارچی خرس](https://www.youtube.com/watch?v=EMOvL-Alsrc)|S04E09|2019-03-21|؟، 29:10|ن|
+|Y49|[بازگشت به بلخ](https://www.youtube.com/watch?v=mLT3vob7pv4)|S04E10|2019-03-21|؟، 28:34|ن|
 |Y50|[دلقک](https://www.youtube.com/watch?v=jVPA2lePo3g)|S04E11|2019-03-20|؟|م|
 |Y51|[قوش](https://www.youtube.com/watch?v=KaZeRJFI0AQ)|S04E12|؟|؟|م|
 |Y52|[توبۀ تیمور](https://www.youtube.com/watch?v=VyQm3SlDCzA)|S04E13|2019-04-09|؟، 32:59|ن|
@@ -171,3 +171,10 @@ D1 برای شروع داستان کافی بود. پایان قسمت از آن
 |---|---|---|
 |D52|توبۀ تیمور|[06:59](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=419s) · [16:37](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=997s) · [23:47](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1427s) · [25:55](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1555s) · [29:17](https://www.youtube.com/watch?v=VyQm3SlDCzA&t=1757s)|
 |D60|داستان دو شهر|[01:08](https://www.youtube.com/watch?v=tIIeTf27INc&t=68s) · [02:41](https://www.youtube.com/watch?v=tIIeTf27INc&t=161s) · [09:11](https://www.youtube.com/watch?v=tIIeTf27INc&t=551s) · [09:27](https://www.youtube.com/watch?v=tIIeTf27INc&t=567s) · [27:34](https://www.youtube.com/watch?v=tIIeTf27INc&t=1654s)|
+
+## ۱۴ • شواهد تکمیلی
+
+|شاهد|قسمت و منبع|نوع و کیفیت|مجوز|
+|---|---|---|---|
+|D04|معرکه‌گیر، [دعوت به کشتی](https://www.youtube.com/watch?v=xvjChPxUJ68&t=87s)، [نقشهٔ اسکندر](https://www.youtube.com/watch?v=xvjChPxUJ68&t=625s)، [کودکان](https://www.youtube.com/watch?v=xvjChPxUJ68&t=1139s)، [درخواست آزادی](https://www.youtube.com/watch?v=xvjChPxUJ68&t=1813s)|رونوشت فارسی Y04، اطمینان متوسط به بالا، تاریخ در جدول Y|ن|
+|D53|[گلرخ در فیلو](https://dashboard.tablighgram.com/v/rm9Yvc5)|شرح اختصاصی بارگذار، تاریخ دقیق نامعلوم، بررسی ۲۰۲۷/۰۱/۰۱، اطمینان پایین، املای نام تعقیب‌کننده نیازمند شنیدن است|م|
