@@ -19,7 +19,7 @@ def check(condition, message):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('query', nargs='?', default='stats',
-                        help='stats, gaps, videos, conflicts, S01E01 or title')
+                        help='stats, gaps, queue, videos, conflicts, S01E01 or title')
     parser.add_argument('--limit', type=int, default=5)
     parser.add_argument('--offset', type=int, default=0)
     args = parser.parse_args()
@@ -43,6 +43,21 @@ def main():
     for path in ROOT.glob('*.md'):
         for link in re.findall(r'\]\(([\w.-]+\.md)\)',path.read_text(encoding='utf8')):
             check((ROOT/link).is_file(), 'missing file '+link)
+    if args.query=='queue':
+        print('# صف داستان‌های باز')
+        print()
+        print('خروجی خودکار از دو جدول. پس از اصلاح، با python catalog.py queue بازسازی شود.')
+        print('در بررسی فعلی رونوشت قابل خواندن برای این عنوان‌ها پیدا نشد و معرفی عمومی کانال جای داستان را نمی‌گیرد. اولویت با زیرنویس فارسی یا نسخهٔ مجاز هر قسمت است. برای شبدیز، مقایسه با صفار هم لازم است.')
+        print()
+        print('|شناسه|عنوان|زمان|ویدئو|خط قسمت|')
+        print('|---|---|---|---|---|')
+        source = (ROOT / 'EPISODES_CATALOG.md').read_text(encoding='utf8')
+        positions = {line.split('|')[1]:i for i,line in enumerate(source.splitlines(),1) if line.startswith('|S0')}
+        by_episode = {v[2]: v for v in vids}
+        for r in gaps:
+            duration = by_episode[r[0]][4].split('، ')[-1] if r[0] in by_episode else '؟'
+            print(f'|{r[0]}|{r[1]}|{duration}|{r[6]}|{positions[r[0]]}|')
+        return
     if args.query=='stats':
         print('episodes',len(eps),'plots',len(eps)-len(gaps),'gaps',len(gaps),
               'video_links',len(vids),'missing_video',len(missing),
